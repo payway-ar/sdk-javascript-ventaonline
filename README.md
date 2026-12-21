@@ -8,7 +8,7 @@ Módulo de conexión con el gateway de pago **Payway**.
 > ### 📘 La documentación completa está en el portal de Payway
 > Este README es solo una introducción. Ahí vas a encontrar guías de integración, ejemplos y la referencia completa de la API.
 >
-> ### 👉 [Ir a la documentación del SDK JavaScript](https://documentacion-ventasonline.payway.com.ar/docs/sdk-s)
+> ### 👉 [Ir a la documentación del SDK JavaScript](https://documentacion-ventasonline.payway.com.ar/docs/sdk-s/sg6ypruvmkn7m-sdk-java-script)
 
 ---
 
@@ -51,7 +51,7 @@ Usar la SDK JavaScript es **opcional**: los SDKs de backend también pueden gene
 ---
 
 <p align="center">
-  <a href="https://documentacion-ventasonline.payway.com.ar/docs/sdk-s">
+  <a href="https://documentacion-ventasonline.payway.com.ar/docs/sdk-s/sg6ypruvmkn7m-sdk-java-script">
     <img src="https://img.shields.io/badge/Documentaci%C3%B3n%20SDK%20JavaScript-Ir%20al%20portal%20%E2%86%92-00A3E0?style=for-the-badge" alt="Documentación SDK JavaScript">
   </a>
 </p>
